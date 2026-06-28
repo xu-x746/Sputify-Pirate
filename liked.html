@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sputify Pirate</title>
+
+    <link rel="icon" href="ZLogo.jpg">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="library">
+        <h1 class="card">
+        Musicas Curtidas:
+        </h1>
+        <div class="card">
+        <a href="index.html"><button class="library button">Menu inicial</button></a>
+        </div>
+    </div>
+
+    <main class="main-content">
+
+        <button onclick="tocarFavoritos(0)" style="width: 16%; background-color: #242424; height: 10%; border-radius: 16px; border: none; color: white; font-size: 80%; text-decoration:double;">▶<area style="margin-left: 12px;">Play</area></button>
+
+    <div id="listaFavoritos"></div>
+
+    </main>
+    <footer id="playerFooter" class="hidden">
+    <button id="prev">⏮</button>
+    <button id="playPause">▶️</button>
+    <button id="next">⏭</button>
+    </footer>
+
+    <script src="ZMusicas.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

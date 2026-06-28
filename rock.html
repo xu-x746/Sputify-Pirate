@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sputify Pirate</title>
+
+    <link rel="icon" href="ZLogo.jpg">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="library">
+        <h1 class="card">
+        Musicas do Rock:
+        </h1>
+        <div class="card">
+        <a href="index.html"><button class="library button">Menu inicial</button></a>
+        </div>
+    </div>
+
+    <main class="main-content">
+
+        <button onclick="iniciarPlaylist(playlistRock)" style="width: 16%; background-color: #242424; height: 10%; border-radius: 16px; border: none; color: white; font-size: 80%; text-decoration:double;">▶<area style="margin-left: 12px;">Play</area></button>
+
+       <div class="listaMusica">
+
+            
+            <div onclick="tocarMusica(0, playlistRock)" class="cardMusica">
+                <img src="ZRock1.png" class="imgcard">
+                <cite>AlexGrohl</cite>
+                <button class="favorito" data-id="1">🤍</button>
+
+            </div>
+            
+            <br>
+            
+            <div onclick="tocarMusica(1, playlistRock)" class="cardMusica">
+                <img src="ZRock2.png" class="imgcard">
+                <cite>MiroMaxMusic</cite>
+                <button class="favorito" data-id="2">🤍</button>
+
+            </div>
+            <br>
+            
+            <div onclick="tocarMusica(2, playlistRock)" class="cardMusica">
+                <img src="ZRock3.png" class="imgcard">
+                <cite>The_Mountain</cite>
+                <button class="favorito" data-id="3">🤍</button>
+
+            </div>
+            <br>
+            
+        </div>
+
+        
+
+    </main>
+
+    <footer id="playerFooter" class="hidden">
+    <button id="prev">⏮</button>
+    <button id="playPause">▶️</button>
+    <button id="next">⏭</button>
+    </footer>
+    
+
+    <script src="ZMusicas.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
